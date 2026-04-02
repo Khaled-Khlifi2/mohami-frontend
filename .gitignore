@@ -1,0 +1,37 @@
+# Backend folders
+server/
+services/
+scripts/
+
+# Environment files
+.env
+.env.local
+.env.production
+emailjs.config.js
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+*.log
+
+# Database
+*.db
+*.sqlite
+
+# Temp files
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
